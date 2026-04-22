@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Form</title>
+    <link rel="stylesheet" href="signup.css" />
+  </head>
+  <body>
+    <main>
+      <section id="form-container" class="card">
+        <header>
+          <h2>Signup</h2>
+        </header>
+
+        <form id="form">
+          <div>
+            <input
+              id="firstname"
+              name="firstname"
+              type="text"
+              placeholder="Enter first name"
+              autocomplete="given-name"
+            />
+            <span id="firstNameError" class="error"></span>
+          </div>
+
+          <div>
+            <input
+              id="lastname"
+              name="lastname"
+              type="text"
+              placeholder="Enter last name"
+              autocomplete="family-name"
+            />
+            <span id="lastNameError" class="error"></span>
+          </div>
+
+          <div>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Enter email"
+              autocomplete="email"
+            />
+            <span id="emailError" class="error"></span>
+          </div>
+
+          <div>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Enter password"
+              autocomplete="new-password"
+            />
+            <span id="passwordError" class="error"></span>
+          </div>
+
+          <footer>
+            <button type="submit">Submit</button>
+          </footer>
+
+          <div class="go-to">
+            <a href="login.html">Already Signup: Go to Login</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="signup.js"></script>
+  </body>
+</html>

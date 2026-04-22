@@ -1,0 +1,92 @@
+/* Reset & base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  padding: 30px;
+  color: #333;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2c3e50;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Table header */
+thead {
+  background: #2c3e50;
+  color: #fff;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: center;
+}
+
+th {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Table rows */
+tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+  background: #f1f7ff;
+}
+
+/* Action buttons (you'll use later in JS) */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Delete button (example class for future use) */
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+/* Logout button */
+#logoutBtn {
+  display: block;
+  margin: 30px auto 0;
+  background: #3498db;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+#logoutBtn:hover {
+  background: #2980b9;
+}
